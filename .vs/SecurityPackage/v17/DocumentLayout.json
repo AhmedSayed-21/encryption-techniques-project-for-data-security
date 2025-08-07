@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|c:\\users\\salma\\onedrive\\desktop\\securitypackage with all tests\\securitypackage\\securitylibrary\\elgamal\\elgamal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\elgamal\\elgamal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|c:\\users\\salma\\onedrive\\desktop\\securitypackage with all tests\\securitypackage\\securitylibrary\\diffiehellman\\diffiehellman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\diffiehellman\\diffiehellman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|c:\\users\\salma\\onedrive\\desktop\\securitypackage with all tests\\securitypackage\\securitylibrary\\rsa\\rsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\rsa\\rsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\aes\\aes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\aes\\aes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\monoalphabetictest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\monoalphabetictest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\aes\\extendedeuclid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\aes\\extendedeuclid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\aestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\aestest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\des\\tripledes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\des\\tripledes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\des\\des.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\des\\des.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\autokeyvigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\autokeyvigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\columnar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\columnar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\playfairtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\playfairtest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\monoalphabetic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\monoalphabetic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\hillciphertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\hillciphertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\des3destest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\des3destest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\ceaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\ceaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\hillcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\hillcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\repeatingkeyvigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\repeatingkeyvigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\vigneretest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\vigneretest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\railfence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\railfence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\mainalgorithms\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\mainalgorithms\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\cryptographictechnique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\cryptographictechnique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\columnartest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\columnartest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|SecurityLibrary||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\ceasertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\ceasertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\railfencetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4638FC66-5518-485D-A541-D0A6044730B0}|SecurityPackageTest\\SecurityPackageTest.csproj|solutionrelative:securitypackagetest\\railfencetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\icryptographictechnique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64AFBAE4-208F-4F5D-B9F4-CCA2E71F36E4}|SecurityLibrary\\SecurityLibrary.csproj|solutionrelative:securitylibrary\\icryptographictechnique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c93a910a-0fa6-4307-93a4-f2bd61ec7828}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ELGAMAL.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\ElGamal\\ELGAMAL.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\ElGamal\\ELGAMAL.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\ElGamal\\ELGAMAL.cs",
+              "RelativeToolTip": "securitylibrary\\ElGamal\\ELGAMAL.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T20:06:35.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DiffieHellman.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\DiffieHellman\\DiffieHellman.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\DiffieHellman\\DiffieHellman.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\DiffieHellman\\DiffieHellman.cs",
+              "RelativeToolTip": "securitylibrary\\DiffieHellman\\DiffieHellman.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T20:06:08.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RSA.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\RSA\\RSA.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\RSA\\RSA.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\RSA\\RSA.cs",
+              "RelativeToolTip": "securitylibrary\\RSA\\RSA.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T11:26:34.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AES.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\AES\\AES.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\AES\\AES.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\AES\\AES.cs",
+              "RelativeToolTip": "securitylibrary\\AES\\AES.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAAQwAYAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T10:41:48.438Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExtendedEuclid.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\AES\\ExtendedEuclid.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\AES\\ExtendedEuclid.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\AES\\ExtendedEuclid.cs",
+              "RelativeToolTip": "securitylibrary\\AES\\ExtendedEuclid.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAEIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T22:46:23.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AESTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\AESTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\AESTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\AESTest.cs",
+              "RelativeToolTip": "securitypackagetest\\AESTest.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAQwAsAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T10:42:08.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TripleDES.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\DES\\TripleDES.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\DES\\TripleDES.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\DES\\TripleDES.cs",
+              "RelativeToolTip": "securitylibrary\\DES\\TripleDES.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAswCgAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:45:04.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DES3DesTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\DES3DesTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\DES3DesTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\DES3DesTest.cs",
+              "RelativeToolTip": "securitypackagetest\\DES3DesTest.cs",
+              "ViewState": "AQIAAFAAAAAAAAAAAAAuwBQAAABMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:44:20.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DES.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\DES\\DES.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\DES\\DES.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\DES\\DES.cs",
+              "RelativeToolTip": "securitylibrary\\DES\\DES.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAM8BAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:20.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AutokeyVigenere.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\AutokeyVigenere.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\AutokeyVigenere.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\AutokeyVigenere.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\AutokeyVigenere.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAqwDEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:20.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlayfairTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\PlayfairTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\PlayfairTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\PlayfairTest.cs",
+              "RelativeToolTip": "securitypackagetest\\PlayfairTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAGMAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Columnar.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\Columnar.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\Columnar.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\Columnar.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\Columnar.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HillCipher.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\HillCipher.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\HillCipher.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\HillCipher.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\HillCipher.cs",
+              "ViewState": "AQIAAEsBAAAAAAAAAAAAAF0BAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Ceaser.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\Ceaser.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\Ceaser.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\Ceaser.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\Ceaser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CryptographicTechnique.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\CryptographicTechnique.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\CryptographicTechnique.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\CryptographicTechnique.cs",
+              "RelativeToolTip": "securitylibrary\\CryptographicTechnique.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CeaserTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\CeaserTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\CeaserTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\CeaserTest.cs",
+              "RelativeToolTip": "securitypackagetest\\CeaserTest.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAIwHIAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Monoalphabetic.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\Monoalphabetic.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\Monoalphabetic.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\Monoalphabetic.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\Monoalphabetic.cs",
+              "ViewState": "AQIAAOUAAAAAAAAAAAAAAPcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HillCipherTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\HillCipherTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\HillCipherTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\HillCipherTest.cs",
+              "RelativeToolTip": "securitypackagetest\\HillCipherTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RepeatingKeyVigenere.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\RepeatingKeyVigenere.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\RepeatingKeyVigenere.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\RepeatingKeyVigenere.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\RepeatingKeyVigenere.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAAAAGMAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RailFence.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\RailFence.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\RailFence.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\RailFence.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\RailFence.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAIEAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "VignereTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\VignereTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\VignereTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\VignereTest.cs",
+              "RelativeToolTip": "securitypackagetest\\VignereTest.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ColumnarTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\ColumnarTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\ColumnarTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\ColumnarTest.cs",
+              "RelativeToolTip": "securitypackagetest\\ColumnarTest.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PlayFair.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\PlayFair.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\MainAlgorithms\\PlayFair.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\MainAlgorithms\\PlayFair.cs",
+              "RelativeToolTip": "securitylibrary\\MainAlgorithms\\PlayFair.cs",
+              "ViewState": "AQIAANEAAAAAAAAAAAAAAPUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SecurityLibrary",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\SecurityLibrary\\SecurityLibrary.csproj",
+              "RelativeDocumentMoniker": "SecurityLibrary\\SecurityLibrary.csproj",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\SecurityLibrary\\SecurityLibrary.csproj",
+              "RelativeToolTip": "SecurityLibrary\\SecurityLibrary.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-03T23:36:31.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MonoalphabeticTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\MonoalphabeticTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\MonoalphabeticTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\MonoalphabeticTest.cs",
+              "RelativeToolTip": "securitypackagetest\\MonoalphabeticTest.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAtwG4AAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RailFenceTest.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\RailFenceTest.cs",
+              "RelativeDocumentMoniker": "securitypackagetest\\RailFenceTest.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitypackagetest\\RailFenceTest.cs",
+              "RelativeToolTip": "securitypackagetest\\RailFenceTest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ICryptographicTechnique.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\ICryptographicTechnique.cs",
+              "RelativeDocumentMoniker": "securitylibrary\\ICryptographicTechnique.cs",
+              "ToolTip": "C:\\Users\\salma\\OneDrive\\Desktop\\SecurityPackage with all tests\\SecurityPackage\\securitylibrary\\ICryptographicTechnique.cs",
+              "RelativeToolTip": "securitylibrary\\ICryptographicTechnique.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:43:21.024Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
